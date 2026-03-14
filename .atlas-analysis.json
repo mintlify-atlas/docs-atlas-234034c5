@@ -1,0 +1,137 @@
+{
+  "projectType": "saas",
+  "projectName": "SmartHR",
+  "projectDescription": "A comprehensive human resources management platform for employee management, recruitment, and organizational operations.",
+  "theme": "linden",
+  "primaryColor": "#2563eb",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e40af",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/employee-management",
+              "features/recruitment",
+              "features/document-management",
+              "features/notifications",
+              "features/calendar-agenda"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/admin-guide",
+              "guides/employee-guide",
+              "guides/authentication"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/configuration",
+              "deployment/database-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/authentication/login",
+              "api/authentication/password-reset"
+            ]
+          },
+          {
+            "group": "Users & Employees",
+            "pages": [
+              "api/users/list-users",
+              "api/users/import-export",
+              "api/users/avatar-management"
+            ]
+          },
+          {
+            "group": "Recruitment",
+            "pages": [
+              "api/recruitment/processes",
+              "api/recruitment/applicants"
+            ]
+          },
+          {
+            "group": "Documents",
+            "pages": [
+              "api/documents/payroll",
+              "api/documents/employee-documents"
+            ]
+          },
+          {
+            "group": "Notifications",
+            "pages": [
+              "api/notifications/create",
+              "api/notifications/manage"
+            ]
+          },
+          {
+            "group": "Calendar",
+            "pages": [
+              "api/calendar/events",
+              "api/calendar/google-integration"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Employee management with role-based access control",
+    "Recruitment and applicant tracking system",
+    "Document management for payroll and employee files",
+    "Notification system with email integration",
+    "Calendar and agenda with Google Calendar integration",
+    "CSV import/export for bulk operations",
+    "PDF generation and parsing capabilities",
+    "User authentication with password recovery"
+  ],
+  "publicApiSurface": [
+    "POST /login - User authentication",
+    "POST /auth/forgot-password - Request password reset",
+    "POST /auth/reset-password - Reset password with token",
+    "GET /api/users/export - Export users to CSV",
+    "POST /api/users/import - Import users from CSV",
+    "GET /api/users/:id/avatar - Get user avatar",
+    "POST /api/users/:id/avatar - Upload user avatar",
+    "GET /api/users - List all users (admin)",
+    "POST /api/users - Create new user (admin)",
+    "PUT /api/users/:id - Update user",
+    "DELETE /api/users/:id - Delete user",
+    "GET /api/recibos - List payroll receipts",
+    "POST /api/recibos - Upload payroll receipt",
+    "GET /api/recibos/:id - Download payroll receipt",
+    "GET /api/empleado-documentos/:empleadoId - Get employee documents",
+    "POST /api/empleado-documentos - Upload employee document",
+    "GET /api/notificaciones - List notifications",
+    "POST /api/notificaciones - Create notification",
+    "GET /api/reclutamiento - List recruitment processes",
+    "POST /api/reclutamiento - Create recruitment process",
+    "GET /api/postulantes - List applicants",
+    "POST /api/postulantes - Create applicant",
+    "GET /api/eventos - List calendar events",
+    "POST /api/eventos - Create calendar event",
+    "GET /auth - Google Calendar OAuth authorization"
+  ]
+}
